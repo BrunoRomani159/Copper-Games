@@ -62,7 +62,7 @@ window.PROMOS = [
     discount: 30, endsAt: '2027-03-31T23:59:59-03:00', color: '#4a5d23',
     match: g => g.genre === 'Sobrevivência' && g.price > 0 },
   { id: 'pechincha', name: 'Pechincha até R$ 30', tagline: 'Joias baratinhas ficam ainda mais baratas: 25% off.',
-    discount: 25, endsAt: '2027-02-15T23:59:59-03:00', color: '#732F3B',
+    discount: 25, endsAt: '2026-12-20T23:59:59-03:00', color: '#732F3B',
     match: g => g.price > 0 && g.price <= 30 },
 ];
 
